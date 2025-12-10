@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChordMaster - Guitar Chord Analyzer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              wood: {
+                800: '#3e2723',
+                900: '#281a16',
+              },
+              fret: {
+                gold: '#d4af37',
+                silver: '#c0c0c0',
+              }
+            },
+            boxShadow: {
+              'glow': '0 0 10px rgba(59, 130, 246, 0.7)',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #121212;
+        color: #e0e0e0;
+      }
+      /* Custom scrollbar for fretboard horizontal scrolling */
+      .fretboard-scroll::-webkit-scrollbar {
+        height: 8px;
+      }
+      .fretboard-scroll::-webkit-scrollbar-track {
+        background: #1e1e1e;
+      }
+      .fretboard-scroll::-webkit-scrollbar-thumb {
+        background: #555;
+        border-radius: 4px;
+      }
+      .fretboard-scroll::-webkit-scrollbar-thumb:hover {
+        background: #777;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.1/",
+    "react/": "https://esm.sh/react@^19.2.1/",
+    "react": "https://esm.sh/react@^19.2.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

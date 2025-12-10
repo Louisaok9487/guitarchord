@@ -1,0 +1,5 @@
+{
+  "name": "ChordMaster",
+  "description": "A professional-grade interactive guitar chord analyzer. Place your fingers on the virtual fretboard to instantly identify chords, intervals, and constituent notes using advanced music theory logic.",
+  "requestFramePermissions": []
+}
